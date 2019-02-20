@@ -1,8 +1,8 @@
-  * **[[Hello front!|0.-Hello-Front!]]**
-  * **[[Catálogo|1.-Catálogo-de-formaciones-y-eventos]]**
-    * [[Formación interna|1.-Catálogo-de-formaciones-y-eventos#formación-interna]]
-    * [[Formación externa|1.-Catálogo-de-formaciones-y-eventos#formación-externa]]
-    * [[Eventos formativos|1.-Catálogo-de-formaciones-y-eventos#eventos-formativos]]
-    * [[Certificaciones|1.-Catálogo-de-formaciones-y-eventos#certificaciones]]
+  * **[[Hello front!|Home]]**
+  * **[[Catálogo|Catálogo-de-formaciones-y-eventos]]**
+    * [[Formación interna|Catálogo-de-formaciones-y-eventos#formación-interna]]
+    * [[Formación externa|Catálogo-de-formaciones-y-eventos#formación-externa]]
+    * [[Eventos formativos|Catálogo-de-formaciones-y-eventos#eventos-formativos]]
+    * [[Certificaciones|Catálogo-de-formaciones-y-eventos#certificaciones]]
   * **[[¡Quiero apuntarme!|Quiero-apuntarme]]**
 
