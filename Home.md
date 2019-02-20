@@ -1,4 +1,5 @@
 ## ¿Dónde estoy?
+
 En este repositorio se encuentra el **catálogo completo** de formaciones internas/externas, eventos y certificaciones para la **Tribu de Frontend** aprobadas por BBVA Next. También es la herramienta que utilizamos para mantener del catálogo y gestionar todas las solicitudes de formación.
 
 ## ¿Qué puedo hacer aquí?
